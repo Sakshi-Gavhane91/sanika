@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indian Culture</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff8dc;
+      color: #333;
+      margin: 0;
+      padding: 0 20px;
+    }
+    header {
+      background-color: #ff9933;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+    h1 {
+      margin: 0;
+    }
+    section {
+      max-width: 800px;
+      margin: 20px auto;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    a {
+      color: #ff9933;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Explore Indian Culture</h1>
+  </header>
+
+  <section>
+    <h2>Overview</h2>
+    <p>
+      India is known for its rich and diverse culture, including traditional arts, festivals, music, dance, cuisine, and languages.
+    </p>
+
+    <h2>Key Aspects</h2>
+    <ul>
+      <li><strong>Festivals:</strong> Diwali, Holi, Eid, Christmas, Pongal, and more.</li>
+      <li><strong>Classical Arts:</strong> Bharatanatyam, Kathak, Carnatic music.</li>
+      <li><strong>Languages:</strong> Hindi, Tamil, Bengali, Telugu, and 20+ official languages.</li>
+      <li><strong>Cuisine:</strong> Diverse regional flavors like North Indian, South Indian, Bengali, Punjabi.</li>
+    </ul>
+
+    <h2>Learn More</h2>
+    <p>
+      Visit the official Indian Culture portal for detailed resources and digital archives: 
+      <a href="https://indianculture.gov.in" target="_blank" rel="noopener noreferrer">indianculture.gov.in</a>
+    </p>
+  </section>
+
+</body>
+</html>
